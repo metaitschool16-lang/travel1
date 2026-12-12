@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071d2b">
+  <meta name="description" content="TRAVEL UZ — O‘zbekiston va dunyo bo‘ylab unutilmas sayohatlar.">
+  <title>TRAVEL UZ — Sayohatingiz shu yerdan boshlanadi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header" id="top">
+  <a class="brand" href="#top"><span class="brand-mark">✦</span><span>TRAVEL<span class="brand-accent">UZ</span><small>DISCOVER MORE</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish">☰</button>
+  <nav class="nav" id="nav">
+    <a href="#tours">Yo‘nalishlar</a><a href="#why">Afzalliklar</a><a href="#about">Biz haqimizda</a><a href="#reviews">Fikrlar</a>
+  </nav>
+  <div class="header-actions"><button class="icon-btn" id="favoritesOpen" title="Saralanganlar">♡<span id="favCount">0</span></button><button class="outline-btn" id="loginOpen">Kirish</button><a class="primary-btn small" href="#booking">Sayohat tanlash <span>↗</span></a></div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-image"></div><div class="hero-shade"></div>
+  <div class="hero-content">
+    <div class="eyebrow light"><span></span> DUNYONI YANGICHA KASHF ETING</div>
+    <h1>Har bir safar —<br><em>yangi bir hikoya.</em></h1>
+    <p>Orzuyingizdagi manzilga biz bilan yo‘l oling. Siz uchun puxta rejalashtirilgan, unutilmas sayohatlar.</p>
+    <div class="hero-buttons"><a class="primary-btn" href="#tours">Sayohatlarni ko‘rish <span>↗</span></a><a class="play-link" href="#about"><span class="play">▶</span> Biz haqimizda</a></div>
+    <div class="hero-stats"><div><strong>120+</strong><span>Yo‘nalish</span></div><i></i><div><strong>8 500+</strong><span>Baxtli sayohatchi</span></div><i></i><div><strong>4.9/5</strong><span>Mijozlar bahosi</span></div></div>
+  </div>
+  <div class="hero-note"><span>✦</span><div><b>Sayohat — bu sarmoya</b><small>Hayotiy xotiralarga qo‘shilgan</small></div></div>
+  <div class="hero-pagination">01 <span></span> 03</div>
+</section>
+
+<section class="search-wrap" id="booking">
+  <form class="search-panel" id="searchForm">
+    <label><span>⌖</span><small>QAYERGA BORASIZ?</small><select id="destinationSelect"><option value="all">Barcha yo‘nalishlar</option><option>Turkiya</option><option>BAA</option><option>O‘zbekiston</option><option>Maldiv orollari</option><option>Italiya</option><option>Yaponiya</option><option>Gruziya</option><option>Misr</option></select></label>
+    <label><span>▦</span><small>JO‘NASH OYI</small><input type="month" id="monthSelect"></label>
+    <label><span>♙</span><small>SAYOHATCHILAR</small><select id="peopleSelect"><option value="1">1 kishi</option><option value="2" selected>2 kishi</option><option value="3">3 kishi</option><option value="4">4 kishi</option><option value="5">5+ kishi</option></select></label>
+    <button class="primary-btn search-submit" type="submit">Sayohat topish <span>⌕</span></button>
+  </form>
+</section>
+
+<section class="section destinations" id="tours">
+  <div class="section-heading"><div><div class="eyebrow"><span></span> ENG MASHHUR MANZILLAR</div><h2>Keyingi manzilingiz<br><em>qayerda bo‘ladi?</em></h2></div><p>Har bir sayohat didingiz va orzularingizga mos bo‘lishi uchun eng yaxshi yo‘nalishlarni tanladik.</p></div>
+  <div class="filter-row"><div class="chips" id="categoryFilters"><button class="chip active" data-category="all">Barchasi</button><button class="chip" data-category="Dengiz">Dengiz</button><button class="chip" data-category="Shahar">Shaharlar</button><button class="chip" data-category="Sarguzasht">Sarguzasht</button><button class="chip" data-category="O‘zbekiston">O‘zbekiston</button></div><div class="sort-wrap"><span id="resultCount">8 ta sayohat</span><select id="sortSelect"><option value="featured">Tavsiya etilgan</option><option value="low">Avval arzonlari</option><option value="high">Avval qimmatlari</option></select></div></div>
+  <div class="tour-grid" id="tourGrid"></div>
+  <div class="center"><button class="text-btn" id="showAllBtn">Barcha sayohatlarni ko‘rish <span>→</span></button></div>
+</section>
+
+<section class="experience" id="why"><div class="experience-photo"></div><div class="experience-copy"><div class="eyebrow light"><span></span> NEGA AYNAN TRAVEL UZ?</div><h2>Sayohatni bizga<br><em>ishoning.</em></h2><p>Biz faqat chipta yoki mehmonxona taklif qilmaymiz. Safaringizning har bir bosqichida yoningizda bo‘lamiz.</p><div class="benefit-list"><div><span>01</span><div><b>Shaxsiy yondashuv</b><small>Istaklaringizga mos individual marshrut.</small></div></div><div><span>02</span><div><b>Tekshirilgan hamkorlar</b><small>Ishonchli aviakompaniya va mehmonxonalar.</small></div></div><div><span>03</span><div><b>24/7 yordam</b><small>Safar davomida doimiy qo‘llab-quvvatlash.</small></div></div></div><a class="light-link" href="#contact">Biz bilan bog‘laning ↗</a></div></section>
+
+<section class="section about" id="about"><div class="about-visual"><img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1000&q=85" alt="Sayohat xaritasi va chamadon"><div class="floating-card"><b>12 yil</b><span>sayohat tajribasi</span></div></div><div class="about-copy"><div class="eyebrow"><span></span> BIZNING MISSIYAMIZ</div><h2>Dunyoni ko‘rish<br><em>hamma uchun.</em></h2><p>TRAVEL UZ — sayohatni qulay, tushunarli va zavqli qilish uchun tashkil etilgan sayyohlik jamoasi. Mahalliy go‘zalliklardan tortib uzoq mamlakatlargacha — sizga mos taassurotlarni topamiz.</p><div class="about-numbers"><div><b>12</b><span>yillik tajriba</span></div><div><b>35</b><span>mamlakat</span></div><div><b>98%</b><span>mamnun mijozlar</span></div></div><a class="dark-link" href="#tours">Yo‘nalishlarni tanlash →</a></div></section>
+
+<section class="testimonial" id="reviews"><div class="eyebrow"><span></span> SAYOHATCHILAR FIKRI</div><h2>Ular biz bilan <em>sayohat qilishdi.</em></h2><div class="review-card"><div class="stars">★★★★★</div><blockquote id="reviewText">“Safarimiz boshidan oxirigacha ajoyib tashkil qilindi. Har bir detal o‘ylangan, mehmonxona va gid juda zo‘r edi. Yana albatta murojaat qilamiz!”</blockquote><div class="review-person"><div class="avatar" id="reviewAvatar">MK</div><div><b id="reviewName">Madina Karimova</b><small id="reviewPlace">Istanbul, Turkiya</small></div><div class="review-controls"><button id="prevReview" aria-label="Oldingi fikr">←</button><button id="nextReview" aria-label="Keyingi fikr">→</button></div></div></div></section>
+
+<section class="newsletter" id="contact"><div><div class="eyebrow light"><span></span> YANGILIKLAR VA MAXSUS TAKLIFLAR</div><h2>Yangi manzillar sizni<br><em>kutmoqda.</em></h2><p>Eng yaxshi takliflar va sayohat ilhomlarini elektron pochtangizga oling.</p></div><form id="newsletterForm"><input type="email" id="emailInput" placeholder="Elektron pochtangiz" required><button type="submit">Obuna bo‘lish ↗</button><small>Obuna bo‘lish orqali maxfiylik siyosatiga rozilik bildirasiz.</small></form></section>
+</main>
+
+<footer class="footer"><div class="footer-top"><a class="brand brand-footer" href="#top"><span class="brand-mark">✦</span><span>TRAVEL<span class="brand-accent">UZ</span><small>DISCOVER MORE</small></span></a><p>Yangi joylar. Yangi taassurotlar.<br>Unutilmas xotiralar.</p><div class="footer-contact"><span>Biz bilan bog‘laning</span><a href="https://t.me/Polat_345" target="_blank" rel="noopener">@Polat_345 ↗</a><small>Har kuni: 09:00 — 21:00</small></div></div><div class="footer-bottom"><span>© 2026 TRAVEL UZ. Barcha huquqlar himoyalangan.</span><a href="#top">Yuqoriga ↑</a><span>Sayohatingiz shu yerdan boshlanadi.</span></div></footer>
+
+<div class="modal-backdrop" id="modalBackdrop"><section class="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose">×</button><div id="modalContent"></div></section></div>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
